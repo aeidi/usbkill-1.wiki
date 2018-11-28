@@ -1,14 +1,14 @@
-Name
+Name :
 mutex_unlock — release the mutex
 
-Synopsis
+Synopsis :
 void __sched mutex_unlock (	struct mutex * lock);
  
-Arguments
+Arguments :
 struct mutex * lock
 the mutex to be released
 
-Description
+Description :
 Unlock a mutex that has been locked by this task previously.
 
 This function must not be used in interrupt context. Unlocking of a not locked mutex is not allowed.
